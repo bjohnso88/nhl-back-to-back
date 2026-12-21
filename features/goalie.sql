@@ -22,9 +22,10 @@ FROM s
 LEFT JOIN no1 USING (game_id, team)
 LEFT JOIN played p ON p.goalie_id = s.goalie_id AND p.game_date = s.game_date - 1;
 
--- Goals saved above expected over his previous 60 games, per 100 unblocked shots, compared with the league's
--- previous year and shrunk toward it. Goals come from the boxscore because MoneyPuck misses some empty-net flags.
--- shortcut: 1000 shots of shrinkage is a starting guess; Step 1 fits it on the 2008-09 and 2009-10 warm-up seasons.
+-- Goals saved above expected over his previous 60 games, per 100 unblocked shots, shrunk toward the league average.
+-- Each game is measured against the league over the year up to that day, because MoneyPuck's xG runs a few percent
+-- high or low in different seasons. Goals come from the boxscore: MoneyPuck misses some empty-net flags.
+-- The 3400 shots of shrinkage are fitted on the 2008-09 and 2009-10 warm-up seasons (analysis/shrinkage.py).
 CREATE OR REPLACE TABLE goalie_quality AS
 WITH gg AS (
     SELECT g.game_id, g.goalie_id, m.game_date, m.start_time_utc, s.shots, s.xg - g.goals_against AS saved
@@ -33,18 +34,17 @@ WITH gg AS (
           FROM shots WHERE NOT empty_net AND goalie_id IS NOT NULL GROUP BY ALL) s USING (game_id, goalie_id)
 ),
 days AS (
-    SELECT d.game_date, coalesce(sum(gg.saved) / sum(gg.shots), 0) AS league
-    FROM (SELECT DISTINCT game_date FROM games) d
-    LEFT JOIN gg ON gg.game_date BETWEEN d.game_date - 365 AND d.game_date - 1
-    GROUP BY d.game_date
+    SELECT game_date, sum(sum(saved)) OVER w / sum(sum(shots)) OVER w AS league
+    FROM gg GROUP BY game_date
+    WINDOW w AS (ORDER BY game_date RANGE BETWEEN INTERVAL 365 DAY PRECEDING AND CURRENT ROW)
 ),
 form AS (
-    SELECT goalie_id, start_time_utc, sum(shots) OVER w AS shots, sum(saved) OVER w AS saved
-    FROM gg WINDOW w AS (PARTITION BY goalie_id ORDER BY start_time_utc ROWS BETWEEN 59 PRECEDING AND CURRENT ROW)
+    SELECT goalie_id, start_time_utc, sum(shots) OVER w AS shots, sum(saved - shots * league) OVER w AS saved
+    FROM gg JOIN days USING (game_date)
+    WINDOW w AS (PARTITION BY goalie_id ORDER BY start_time_utc ROWS BETWEEN 59 PRECEDING AND CURRENT ROW)
 )
-SELECT t.game_id, t.team, coalesce(f.shots, 0) AS goalie_shots,
-       coalesce(100 * (f.saved - f.shots * d.league) / (f.shots + 1000), 0) AS goalie_gsax100
-FROM (SELECT x.*, s.start_time_utc, s.game_date FROM team_starter x JOIN team_schedule s USING (game_id, team)
+SELECT t.game_id, t.team, coalesce(f.shots, 0) AS goalie_shots, coalesce(f.saved, 0) AS goalie_saved,
+       100 * coalesce(f.saved, 0) / (coalesce(f.shots, 0) + 3400) AS goalie_gsax100
+FROM (SELECT x.*, s.start_time_utc FROM team_starter x JOIN team_schedule s USING (game_id, team)
       WHERE x.goalie_id IS NOT NULL) t
-JOIN days d USING (game_date)
 ASOF LEFT JOIN form f ON f.goalie_id = t.goalie_id AND t.start_time_utc > f.start_time_utc;

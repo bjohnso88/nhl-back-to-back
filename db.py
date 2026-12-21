@@ -27,3 +27,4 @@ def features(con):
     for name in ("schedule", "goalie"):
         con.execute((ROOT / "features" / f"{name}.sql").read_text())
     elo.build(con)
+    con.execute((ROOT / "features" / "tables.sql").read_text())

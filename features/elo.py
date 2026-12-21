@@ -24,6 +24,7 @@ def build(con):
     rows = rate(con.execute("""
         SELECT game_id, season, franchise(home), franchise(away), home_score - away_score,
                venue NOT IN (SELECT venue FROM neutral_venues)
+                   AND NOT (season = 2019 AND game_type = 3)  -- playoff bubble
         FROM games ORDER BY start_time_utc, game_id""").fetchall())
     con.execute("CREATE OR REPLACE TABLE elo (game_id INTEGER PRIMARY KEY, home_elo DOUBLE, away_elo DOUBLE)")
     if rows:

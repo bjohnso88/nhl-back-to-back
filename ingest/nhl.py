@@ -18,7 +18,7 @@ def parse_game(g):
 
 
 def schedule(season):
-    """Final regular season and playoff games for a season start year, as games rows."""
+    """Final regular season and playoff games for a season start year, as the API gives them."""
     games, day = {}, f"{season}-09-15"
     while day and day <= date.today().isoformat():
         week = json.loads(get(f"{API}/schedule/{day}"))
@@ -27,7 +27,7 @@ def schedule(season):
             break
         for g in found:
             if g["season"] // 10000 == season and g["gameType"] in (2, 3) and g["gameState"] == "OFF":
-                games[g["id"]] = parse_game(g)
+                games[g["id"]] = g
         day = week.get("nextStartDate")
     return list(games.values())
 
@@ -41,7 +41,7 @@ def parse_goalies(box):
     rows = []
     for side in ("homeTeam", "awayTeam"):
         for p in box["playerByGameStats"][side]["goalies"]:
-            minutes, seconds = p["toi"].split(":")
+            minutes, seconds = p.get("toi", "00:00").split(":")  # 2008-09 leaves it out for backups who sat
             rows.append((box["id"], box[side]["abbrev"], p["playerId"], p["name"]["default"], p.get("starter", False),
                          int(minutes) * 60 + int(seconds), p.get("goalsAgainst", 0)))
     return rows

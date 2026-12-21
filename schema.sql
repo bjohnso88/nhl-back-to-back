@@ -39,3 +39,10 @@ CREATE TABLE IF NOT EXISTS shots (
     empty_net BOOLEAN,
     PRIMARY KEY (game_id, event_id)
 );
+
+-- MoneyPuck team totals per game, from the home team's row. The 5v5 figures leave out empty nets.
+CREATE TABLE IF NOT EXISTS team_xg (
+    game_id INTEGER PRIMARY KEY,
+    home_xg DOUBLE, away_xg DOUBLE, home_xg_5v5 DOUBLE, away_xg_5v5 DOUBLE,
+    home_penalties INTEGER, away_penalties INTEGER  -- penalties taken
+);

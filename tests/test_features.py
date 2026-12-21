@@ -83,7 +83,7 @@ def test_goalie_quality_uses_earlier_games_and_the_league(mem):
     first, second = mem.rows("goalie_quality", "DAL", "goalie_shots, goalie_gsax100")
     assert first == (0, 0)
     league = 4 / 100
-    assert second == (50, pytest.approx(100 * (4 - 50 * league) / 1050))
+    assert second == (50, pytest.approx(100 * (4 - 50 * league) / 3450))
 
 
 def test_elo():
