@@ -1,0 +1,3165 @@
+[
+ {
+  "what": "win",
+  "model": "A",
+  "group": "any",
+  "venue": "home",
+  "value": -6.9032,
+  "lo": -9.2114,
+  "hi": -4.6387,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "A",
+  "group": "any",
+  "venue": "road",
+  "value": -6.0857,
+  "lo": -7.7497,
+  "hi": -4.4379,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "A",
+  "group": "any",
+  "venue": "all",
+  "value": -6.3486,
+  "lo": -7.8366,
+  "hi": -4.9051,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "B",
+  "group": "any",
+  "venue": "home",
+  "value": -6.4619,
+  "lo": -9.0042,
+  "hi": -3.9739,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "B",
+  "group": "any",
+  "venue": "road",
+  "value": -5.7195,
+  "lo": -7.6883,
+  "hi": -3.7819,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "B",
+  "group": "any",
+  "venue": "all",
+  "value": -5.9582,
+  "lo": -7.6473,
+  "hi": -4.3774,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "home",
+  "value": -6.498,
+  "lo": -9.0501,
+  "hi": -4.0519,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "road",
+  "value": -5.6166,
+  "lo": -7.5521,
+  "hi": -3.7259,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "all",
+  "value": -5.9,
+  "lo": -7.5992,
+  "hi": -4.3191,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "home",
+  "value": -6.4062,
+  "lo": -8.9557,
+  "hi": -3.9503,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4933,
+  "lo": -7.4703,
+  "hi": -3.6019,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "all",
+  "value": -5.7868,
+  "lo": -7.4893,
+  "hi": -4.1654,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -6.3152,
+  "lo": -8.8776,
+  "hi": -3.837,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4519,
+  "lo": -7.4564,
+  "hi": -3.5537,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -5.7295,
+  "lo": -7.4352,
+  "hi": -4.1288,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -6.1889,
+  "lo": -8.7862,
+  "hi": -3.7698,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4344,
+  "lo": -7.4495,
+  "hi": -3.5078,
+  "unit": "points"
+ },
+ {
+  "what": "win",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -5.677,
+  "lo": -7.4479,
+  "hi": -4.0849,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "B",
+  "group": "any",
+  "venue": "home",
+  "value": -3.8478,
+  "lo": -6.3424,
+  "hi": -1.3711,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "B",
+  "group": "any",
+  "venue": "road",
+  "value": -4.8492,
+  "lo": -6.8027,
+  "hi": -3.062,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "B",
+  "group": "any",
+  "venue": "all",
+  "value": -4.5272,
+  "lo": -6.1656,
+  "hi": -3.0103,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -3.4259,
+  "lo": -5.9259,
+  "hi": -0.8787,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -4.7048,
+  "lo": -6.6346,
+  "hi": -2.892,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -4.2936,
+  "lo": -5.942,
+  "hi": -2.7299,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -3.2875,
+  "lo": -5.8389,
+  "hi": -0.7715,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -4.8132,
+  "lo": -6.7717,
+  "hi": -2.9909,
+  "unit": "points"
+ },
+ {
+  "what": "regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -4.3227,
+  "lo": -5.9728,
+  "hi": -2.7642,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "B",
+  "group": "any",
+  "venue": "home",
+  "value": -5.1348,
+  "lo": -7.9852,
+  "hi": -2.3747,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "B",
+  "group": "any",
+  "venue": "road",
+  "value": -5.7622,
+  "lo": -8.135,
+  "hi": -3.5687,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "B",
+  "group": "any",
+  "venue": "all",
+  "value": -5.5594,
+  "lo": -7.5464,
+  "hi": -3.7131,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -4.8102,
+  "lo": -7.6167,
+  "hi": -2.1049,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -5.5536,
+  "lo": -7.8726,
+  "hi": -3.3503,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -5.3133,
+  "lo": -7.3064,
+  "hi": -3.444,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -4.6548,
+  "lo": -7.5225,
+  "hi": -1.9315,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -5.617,
+  "lo": -7.972,
+  "hi": -3.3492,
+  "unit": "points"
+ },
+ {
+  "what": "win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -5.306,
+  "lo": -7.2866,
+  "hi": -3.4003,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2010-11 to 2019-20",
+  "venue": "home",
+  "value": -5.7038,
+  "lo": -8.8875,
+  "hi": -2.7936,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2010-11 to 2019-20",
+  "venue": "road",
+  "value": -4.439,
+  "lo": -6.6782,
+  "hi": -2.1925,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2010-11 to 2019-20",
+  "venue": "all",
+  "value": -4.8251,
+  "lo": -6.8281,
+  "hi": -2.9007,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2020-21",
+  "venue": "home",
+  "value": -12.7603,
+  "lo": -24.784,
+  "hi": 0.6178,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2020-21",
+  "venue": "road",
+  "value": -16.0645,
+  "lo": -28.6614,
+  "hi": -3.3317,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2020-21",
+  "venue": "all",
+  "value": -14.4675,
+  "lo": -25.7047,
+  "hi": -2.3718,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2021-22 to 2025-26",
+  "venue": "home",
+  "value": -7.4641,
+  "lo": -11.6112,
+  "hi": -3.4068,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2021-22 to 2025-26",
+  "venue": "road",
+  "value": -7.5375,
+  "lo": -10.4657,
+  "hi": -4.6543,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2021-22 to 2025-26",
+  "venue": "all",
+  "value": -7.5132,
+  "lo": -10.1349,
+  "hi": -4.9746,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2026-27",
+  "venue": "home",
+  "value": -16.0678,
+  "lo": -30.9003,
+  "hi": -0.7491,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2026-27",
+  "venue": "road",
+  "value": -11.2236,
+  "lo": -20.3794,
+  "hi": -1.6023,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "B",
+  "group": "2026-27",
+  "venue": "all",
+  "value": -12.7046,
+  "lo": -21.2943,
+  "hi": -3.3818,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "home",
+  "value": -5.5769,
+  "lo": -8.7676,
+  "hi": -2.6078,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "road",
+  "value": -4.2066,
+  "lo": -6.48,
+  "hi": -1.9656,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "all",
+  "value": -4.6249,
+  "lo": -6.6469,
+  "hi": -2.6907,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "home",
+  "value": -12.594,
+  "lo": -24.7266,
+  "hi": 1.0438,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "road",
+  "value": -15.7452,
+  "lo": -28.5502,
+  "hi": -3.1383,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "all",
+  "value": -14.2221,
+  "lo": -25.4763,
+  "hi": -1.9868,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "home",
+  "value": -7.252,
+  "lo": -11.335,
+  "hi": -3.2492,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "road",
+  "value": -7.2098,
+  "lo": -10.1822,
+  "hi": -4.3118,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "all",
+  "value": -7.2238,
+  "lo": -9.8865,
+  "hi": -4.697,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "home",
+  "value": -16.3689,
+  "lo": -31.1977,
+  "hi": -1.0286,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "road",
+  "value": -11.1486,
+  "lo": -20.2678,
+  "hi": -1.6937,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "all",
+  "value": -12.7446,
+  "lo": -21.1516,
+  "hi": -3.4135,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "home",
+  "value": -5.4769,
+  "lo": -8.6588,
+  "hi": -2.5586,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "road",
+  "value": -4.1842,
+  "lo": -6.5021,
+  "hi": -1.9255,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "all",
+  "value": -4.5787,
+  "lo": -6.6088,
+  "hi": -2.6105,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "home",
+  "value": -12.3502,
+  "lo": -24.4693,
+  "hi": 1.149,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "road",
+  "value": -15.692,
+  "lo": -28.5085,
+  "hi": -3.0177,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "all",
+  "value": -14.0768,
+  "lo": -25.3459,
+  "hi": -1.8763,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "home",
+  "value": -7.0974,
+  "lo": -11.2363,
+  "hi": -3.0289,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "road",
+  "value": -7.2307,
+  "lo": -10.2475,
+  "hi": -4.3111,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "all",
+  "value": -7.1865,
+  "lo": -9.8852,
+  "hi": -4.6556,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "home",
+  "value": -16.1281,
+  "lo": -31.073,
+  "hi": -0.7967,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "road",
+  "value": -11.1513,
+  "lo": -20.3878,
+  "hi": -1.5545,
+  "unit": "points"
+ },
+ {
+  "what": "by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "all",
+  "value": -12.6729,
+  "lo": -21.1474,
+  "hi": -3.2392,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "B",
+  "group": "same goalie",
+  "venue": "home",
+  "value": -8.3526,
+  "lo": -12.6894,
+  "hi": -3.8084,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "B",
+  "group": "same goalie",
+  "venue": "road",
+  "value": -5.3404,
+  "lo": -8.8169,
+  "hi": -1.9894,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "B",
+  "group": "same goalie",
+  "venue": "all",
+  "value": -6.3803,
+  "lo": -9.2083,
+  "hi": -3.5586,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "B",
+  "group": "other goalie",
+  "venue": "home",
+  "value": -5.8481,
+  "lo": -8.6256,
+  "hi": -3.0481,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "B",
+  "group": "other goalie",
+  "venue": "road",
+  "value": -5.8432,
+  "lo": -7.9276,
+  "hi": -3.7375,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "B",
+  "group": "other goalie",
+  "venue": "all",
+  "value": -5.8447,
+  "lo": -7.6163,
+  "hi": -4.1138,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "C",
+  "group": "same goalie",
+  "venue": "home",
+  "value": -8.3174,
+  "lo": -12.6386,
+  "hi": -3.7537,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "C",
+  "group": "same goalie",
+  "venue": "road",
+  "value": -5.3732,
+  "lo": -8.8363,
+  "hi": -2.0084,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "C",
+  "group": "same goalie",
+  "venue": "all",
+  "value": -6.3896,
+  "lo": -9.2356,
+  "hi": -3.5906,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "C",
+  "group": "other goalie",
+  "venue": "home",
+  "value": -5.6522,
+  "lo": -8.4707,
+  "hi": -2.8505,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "C",
+  "group": "other goalie",
+  "venue": "road",
+  "value": -5.4925,
+  "lo": -7.5997,
+  "hi": -3.3791,
+  "unit": "points"
+ },
+ {
+  "what": "by goalie",
+  "model": "C",
+  "group": "other goalie",
+  "venue": "all",
+  "value": -5.5428,
+  "lo": -7.3453,
+  "hi": -3.7636,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -6.3307,
+  "lo": -8.8749,
+  "hi": -3.8309,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4474,
+  "lo": -7.4442,
+  "hi": -3.5417,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -5.7314,
+  "lo": -7.4291,
+  "hi": -4.1313,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -6.3183,
+  "lo": -8.8768,
+  "hi": -3.8409,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4422,
+  "lo": -7.4451,
+  "hi": -3.5366,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -5.7239,
+  "lo": -7.4245,
+  "hi": -4.1237,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -6.315,
+  "lo": -8.8738,
+  "hi": -3.8491,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4591,
+  "lo": -7.4613,
+  "hi": -3.5662,
+  "unit": "points"
+ },
+ {
+  "what": "shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -5.7343,
+  "lo": -7.4412,
+  "hi": -4.1392,
+  "unit": "points"
+ },
+ {
+  "what": "resampling h_team",
+  "model": "B",
+  "group": "any",
+  "venue": "home",
+  "value": -6.4619,
+  "lo": -9.0722,
+  "hi": -3.9553,
+  "unit": "points"
+ },
+ {
+  "what": "resampling h_team",
+  "model": "B",
+  "group": "any",
+  "venue": "road",
+  "value": -5.7195,
+  "lo": -7.7007,
+  "hi": -3.6653,
+  "unit": "points"
+ },
+ {
+  "what": "resampling h_team",
+  "model": "B",
+  "group": "any",
+  "venue": "all",
+  "value": -5.9582,
+  "lo": -7.6174,
+  "hi": -4.2602,
+  "unit": "points"
+ },
+ {
+  "what": "resampling h_team",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -6.1889,
+  "lo": -8.8068,
+  "hi": -3.7011,
+  "unit": "points"
+ },
+ {
+  "what": "resampling h_team",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4344,
+  "lo": -7.4685,
+  "hi": -3.3534,
+  "unit": "points"
+ },
+ {
+  "what": "resampling h_team",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -5.677,
+  "lo": -7.3691,
+  "hi": -3.9559,
+  "unit": "points"
+ },
+ {
+  "what": "resampling a_team",
+  "model": "B",
+  "group": "any",
+  "venue": "home",
+  "value": -6.4619,
+  "lo": -9.0392,
+  "hi": -3.975,
+  "unit": "points"
+ },
+ {
+  "what": "resampling a_team",
+  "model": "B",
+  "group": "any",
+  "venue": "road",
+  "value": -5.7195,
+  "lo": -7.6844,
+  "hi": -3.723,
+  "unit": "points"
+ },
+ {
+  "what": "resampling a_team",
+  "model": "B",
+  "group": "any",
+  "venue": "all",
+  "value": -5.9582,
+  "lo": -7.6427,
+  "hi": -4.2255,
+  "unit": "points"
+ },
+ {
+  "what": "resampling a_team",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -6.1889,
+  "lo": -8.7342,
+  "hi": -3.6815,
+  "unit": "points"
+ },
+ {
+  "what": "resampling a_team",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -5.4344,
+  "lo": -7.3915,
+  "hi": -3.4016,
+  "unit": "points"
+ },
+ {
+  "what": "resampling a_team",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -5.677,
+  "lo": -7.3657,
+  "hi": -3.9255,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "home",
+  "value": -0.5591,
+  "lo": -3.0881,
+  "hi": 1.836,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "home",
+  "value": 0.0361,
+  "lo": -0.1118,
+  "hi": 0.1881,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "road",
+  "value": 1.7989,
+  "lo": -0.9881,
+  "hi": 5.2056,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "road",
+  "value": -0.1029,
+  "lo": -0.2722,
+  "hi": 0.0565,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "all",
+  "value": 0.9767,
+  "lo": -1.2695,
+  "hi": 3.2974,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C as planned",
+  "group": "any",
+  "venue": "all",
+  "value": -0.0582,
+  "lo": -0.1933,
+  "hi": 0.0711,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "home",
+  "value": 0.8616,
+  "lo": -2.9261,
+  "hi": 5.0729,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "home",
+  "value": -0.0557,
+  "lo": -0.2983,
+  "hi": 0.1856,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "road",
+  "value": 3.9544,
+  "lo": 0.298,
+  "hi": 8.7668,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "road",
+  "value": -0.2262,
+  "lo": -0.4464,
+  "hi": -0.0162,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "all",
+  "value": 2.876,
+  "lo": 0.1707,
+  "hi": 6.1442,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C no new-goalie term",
+  "group": "any",
+  "venue": "all",
+  "value": -0.1714,
+  "lo": -0.3464,
+  "hi": -0.0095,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": 2.2706,
+  "lo": -2.051,
+  "hi": 7.6372,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -0.1467,
+  "lo": -0.434,
+  "hi": 0.1313,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": 4.6772,
+  "lo": -0.0074,
+  "hi": 11.1273,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -0.2675,
+  "lo": -0.565,
+  "hi": 0.0004,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": 3.8381,
+  "lo": 0.3089,
+  "hi": 8.1185,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2287,
+  "lo": -0.4561,
+  "hi": -0.0203,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": 4.2249,
+  "lo": -1.6601,
+  "hi": 11.8807,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -0.273,
+  "lo": -0.6545,
+  "hi": 0.1016,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": 4.9845,
+  "lo": -1.259,
+  "hi": 13.1593,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -0.2851,
+  "lo": -0.6538,
+  "hi": 0.0729,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": 4.7196,
+  "lo": 0.1486,
+  "hi": 10.7326,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2812,
+  "lo": -0.5747,
+  "hi": -0.0098,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": 10.964,
+  "lo": 3.3347,
+  "hi": 35.2746,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -0.4219,
+  "lo": -0.7163,
+  "hi": -0.1332,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": 2.9789,
+  "lo": -2.8559,
+  "hi": 9.8564,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -0.1445,
+  "lo": -0.427,
+  "hi": 0.1299,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": 5.1609,
+  "lo": 0.4785,
+  "hi": 11.2513,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, regulation win",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2336,
+  "lo": -0.4497,
+  "hi": -0.0225,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": 14.5602,
+  "lo": 4.1437,
+  "hi": 44.7691,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -0.5602,
+  "lo": -0.9761,
+  "hi": -0.1802,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": 0.7418,
+  "lo": -6.9633,
+  "hi": 9.0739,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -0.036,
+  "lo": -0.4137,
+  "hi": 0.3184,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": 4.5178,
+  "lo": -1.905,
+  "hi": 12.3094,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, regulation win",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2045,
+  "lo": -0.496,
+  "hi": 0.0816,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": 6.3209,
+  "lo": 0.2204,
+  "hi": 17.3478,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -0.3246,
+  "lo": -0.6395,
+  "hi": -0.0126,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": 3.6203,
+  "lo": -1.8828,
+  "hi": 10.5703,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -0.2086,
+  "lo": -0.5315,
+  "hi": 0.1175,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": 4.4266,
+  "lo": -0.1271,
+  "hi": 9.9018,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win, regulation games only",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2461,
+  "lo": -0.4957,
+  "hi": 0.0065,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": 9.3489,
+  "lo": 1.2914,
+  "hi": 24.1654,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "home",
+  "value": -0.48,
+  "lo": -0.9182,
+  "hi": -0.0614,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": 2.5211,
+  "lo": -5.3945,
+  "hi": 11.0671,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "road",
+  "value": -0.1453,
+  "lo": -0.5757,
+  "hi": 0.2867,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": 4.5595,
+  "lo": -1.5521,
+  "hi": 11.4366,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, win, regulation games only",
+  "model": "D",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2535,
+  "lo": -0.5845,
+  "hi": 0.086,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "home",
+  "value": 2.2253,
+  "lo": -1.9237,
+  "hi": 8.5011,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "home",
+  "value": -0.1269,
+  "lo": -0.3666,
+  "hi": 0.1074,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "road",
+  "value": 5.235,
+  "lo": -0.702,
+  "hi": 14.8302,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "road",
+  "value": -0.2324,
+  "lo": -0.5174,
+  "hi": 0.0306,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "all",
+  "value": 4.1491,
+  "lo": -0.0193,
+  "hi": 10.147,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2010-11 to 2019-20",
+  "venue": "all",
+  "value": -0.2002,
+  "lo": -0.417,
+  "hi": 0.0011,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "home",
+  "value": 1.3039,
+  "lo": -7.2359,
+  "hi": 11.0192,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "home",
+  "value": -0.1664,
+  "lo": -0.6353,
+  "hi": 0.2509,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "road",
+  "value": 1.9873,
+  "lo": -1.5418,
+  "hi": 10.5043,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "road",
+  "value": -0.3192,
+  "lo": -0.8929,
+  "hi": 0.173,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "all",
+  "value": 1.696,
+  "lo": -1.2834,
+  "hi": 10.9443,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2020-21",
+  "venue": "all",
+  "value": -0.2454,
+  "lo": -0.6879,
+  "hi": 0.1145,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "home",
+  "value": 2.8421,
+  "lo": -2.9208,
+  "hi": 10.9331,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "home",
+  "value": -0.2121,
+  "lo": -0.6216,
+  "hi": 0.2078,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "road",
+  "value": 4.3474,
+  "lo": 0.1881,
+  "hi": 10.5735,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "road",
+  "value": -0.3277,
+  "lo": -0.686,
+  "hi": -0.0152,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "all",
+  "value": 3.8518,
+  "lo": 0.2557,
+  "hi": 8.6756,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2021-22 to 2025-26",
+  "venue": "all",
+  "value": -0.2894,
+  "lo": -0.5728,
+  "hi": -0.0177,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "home",
+  "value": -1.874,
+  "lo": -14.0359,
+  "hi": 4.1086,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "home",
+  "value": 0.3011,
+  "lo": -0.2825,
+  "hi": 0.8902,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "road",
+  "value": 0.6687,
+  "lo": -4.5621,
+  "hi": 7.6666,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "road",
+  "value": -0.075,
+  "lo": -0.5002,
+  "hi": 0.2956,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "all",
+  "value": -0.3145,
+  "lo": -5.6253,
+  "hi": 3.8398,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "C",
+  "group": "2026-27",
+  "venue": "all",
+  "value": 0.04,
+  "lo": -0.3563,
+  "hi": 0.3798,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "home",
+  "value": 3.9779,
+  "lo": -1.4137,
+  "hi": 12.6,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "home",
+  "value": -0.2269,
+  "lo": -0.5325,
+  "hi": 0.0763,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "road",
+  "value": 5.7416,
+  "lo": -1.7951,
+  "hi": 17.6526,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "road",
+  "value": -0.2549,
+  "lo": -0.6001,
+  "hi": 0.08,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "all",
+  "value": 5.1052,
+  "lo": -0.4794,
+  "hi": 12.9839,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2010-11 to 2019-20",
+  "venue": "all",
+  "value": -0.2463,
+  "lo": -0.5321,
+  "hi": 0.0248,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "home",
+  "value": 3.2141,
+  "lo": -15.9242,
+  "hi": 22.6727,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "home",
+  "value": -0.4101,
+  "lo": -1.1007,
+  "hi": 0.2581,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "road",
+  "value": 2.3183,
+  "lo": -2.1548,
+  "hi": 12.7679,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "road",
+  "value": -0.3724,
+  "lo": -1.0462,
+  "hi": 0.2334,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "all",
+  "value": 2.7002,
+  "lo": -1.2758,
+  "hi": 16.3409,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2020-21",
+  "venue": "all",
+  "value": -0.3906,
+  "lo": -0.984,
+  "hi": 0.1463,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "home",
+  "value": 4.9134,
+  "lo": -2.0324,
+  "hi": 16.4993,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "home",
+  "value": -0.3667,
+  "lo": -0.8932,
+  "hi": 0.1413,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "road",
+  "value": 4.0699,
+  "lo": -1.8439,
+  "hi": 11.5625,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "road",
+  "value": -0.3068,
+  "lo": -0.7549,
+  "hi": 0.1324,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "all",
+  "value": 4.3476,
+  "lo": -0.059,
+  "hi": 10.1753,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2021-22 to 2025-26",
+  "venue": "all",
+  "value": -0.3266,
+  "lo": -0.6706,
+  "hi": 0.0056,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "home",
+  "value": -0.3753,
+  "lo": -9.7713,
+  "hi": 8.921,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "home",
+  "value": 0.0603,
+  "lo": -0.7112,
+  "hi": 0.8089,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "road",
+  "value": 0.6444,
+  "lo": -7.9769,
+  "hi": 10.0967,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "road",
+  "value": -0.0723,
+  "lo": -0.6777,
+  "hi": 0.4866,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "all",
+  "value": 0.2501,
+  "lo": -5.4455,
+  "hi": 6.3,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, by era",
+  "model": "D",
+  "group": "2026-27",
+  "venue": "all",
+  "value": -0.0318,
+  "lo": -0.5826,
+  "hi": 0.4429,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": 2.0306,
+  "lo": -2.3656,
+  "hi": 7.5255,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -0.1312,
+  "lo": -0.4149,
+  "hi": 0.1443,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": 4.7566,
+  "lo": 0.0738,
+  "hi": 11.0846,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -0.2721,
+  "lo": -0.5652,
+  "hi": -0.0046,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": 3.8061,
+  "lo": 0.5136,
+  "hi": 8.0257,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 300",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2268,
+  "lo": -0.4447,
+  "hi": -0.0251,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": 2.2216,
+  "lo": -2.1698,
+  "hi": 7.7513,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -0.1436,
+  "lo": -0.4356,
+  "hi": 0.1327,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": 4.8472,
+  "lo": 0.0982,
+  "hi": 11.2449,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -0.2772,
+  "lo": -0.5746,
+  "hi": -0.0056,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": 3.9317,
+  "lo": 0.4237,
+  "hi": 8.2276,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 1000",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2343,
+  "lo": -0.4564,
+  "hi": -0.0254,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": 2.2736,
+  "lo": -1.9448,
+  "hi": 7.6739,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "home",
+  "value": -0.1469,
+  "lo": -0.4281,
+  "hi": 0.1305,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": 4.5521,
+  "lo": -0.1527,
+  "hi": 10.9105,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "road",
+  "value": -0.2604,
+  "lo": -0.5572,
+  "hi": 0.0081,
+  "unit": "points"
+ },
+ {
+  "what": "goalie share, shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": 3.7576,
+  "lo": 0.2523,
+  "hi": 8.0278,
+  "unit": "percent"
+ },
+ {
+  "what": "goalie part, shrinkage 10000",
+  "model": "C",
+  "group": "any",
+  "venue": "all",
+  "value": -0.2239,
+  "lo": -0.4494,
+  "hi": -0.0159,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "B",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "home",
+  "value": -1.7603,
+  "lo": -6.7519,
+  "hi": 3.3666,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "B",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "home",
+  "value": -8.6037,
+  "lo": -23.9463,
+  "hi": 7.1758,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "B",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "road",
+  "value": -3.0984,
+  "lo": -6.4464,
+  "hi": 0.2017,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "B",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "road",
+  "value": -3.6862,
+  "lo": -13.4689,
+  "hi": 5.8462,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "B",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "all",
+  "value": -2.6881,
+  "lo": -5.8416,
+  "hi": 0.3727,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "B",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "all",
+  "value": -5.1915,
+  "lo": -14.1449,
+  "hi": 4.2079,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "C",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "home",
+  "value": -1.6751,
+  "lo": -6.6279,
+  "hi": 3.4219,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "C",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "home",
+  "value": -9.1169,
+  "lo": -24.1993,
+  "hi": 6.4955,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "C",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "road",
+  "value": -3.0031,
+  "lo": -6.3275,
+  "hi": 0.2753,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "C",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "road",
+  "value": -3.9388,
+  "lo": -13.6793,
+  "hi": 5.6537,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "C",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "all",
+  "value": -2.5989,
+  "lo": -5.7232,
+  "hi": 0.4635,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "C",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "all",
+  "value": -5.5208,
+  "lo": -14.4373,
+  "hi": 3.8313,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "D",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "home",
+  "value": -1.6205,
+  "lo": -6.5387,
+  "hi": 3.454,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "D",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "home",
+  "value": -9.0307,
+  "lo": -24.2078,
+  "hi": 6.7022,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "D",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "road",
+  "value": -3.0465,
+  "lo": -6.3738,
+  "hi": 0.2173,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "D",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "road",
+  "value": -3.9206,
+  "lo": -13.6645,
+  "hi": 5.5831,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "D",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "venue": "all",
+  "value": -2.6078,
+  "lo": -5.7452,
+  "hi": 0.455,
+  "unit": "points"
+ },
+ {
+  "what": "era change",
+  "model": "D",
+  "group": "2026-27 minus 2021-22 to 2025-26",
+  "venue": "all",
+  "value": -5.4863,
+  "lo": -14.4805,
+  "hi": 3.959,
+  "unit": "points"
+ },
+ {
+  "what": "same minus other goalie",
+  "model": "B",
+  "group": "difference",
+  "venue": "home",
+  "value": -2.5045,
+  "lo": -7.5724,
+  "hi": 2.5116,
+  "unit": "points"
+ },
+ {
+  "what": "same minus other goalie",
+  "model": "B",
+  "group": "difference",
+  "venue": "road",
+  "value": 0.5027,
+  "lo": -2.9779,
+  "hi": 4.0781,
+  "unit": "points"
+ },
+ {
+  "what": "same minus other goalie",
+  "model": "B",
+  "group": "difference",
+  "venue": "all",
+  "value": -0.5356,
+  "lo": -3.4277,
+  "hi": 2.5077,
+  "unit": "points"
+ },
+ {
+  "what": "same minus other goalie",
+  "model": "C",
+  "group": "difference",
+  "venue": "home",
+  "value": -2.6652,
+  "lo": -7.7836,
+  "hi": 2.3154,
+  "unit": "points"
+ },
+ {
+  "what": "same minus other goalie",
+  "model": "C",
+  "group": "difference",
+  "venue": "road",
+  "value": 0.1193,
+  "lo": -3.3598,
+  "hi": 3.6619,
+  "unit": "points"
+ },
+ {
+  "what": "same minus other goalie",
+  "model": "C",
+  "group": "difference",
+  "venue": "all",
+  "value": -0.8469,
+  "lo": -3.7903,
+  "hi": 2.2239,
+  "unit": "points"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "intercept",
+  "value": 0.1507,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "elo_diff",
+  "value": 0.5934,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_b2b",
+  "value": -0.2712,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_b2b",
+  "value": 0.2408,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_rest2",
+  "value": 0.0025,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_rest2",
+  "value": -0.0839,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_rest3",
+  "value": -0.09,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_rest3",
+  "value": -0.0027,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_opener",
+  "value": 0.2094,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_opener",
+  "value": -0.3163,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_3in4",
+  "value": -0.0743,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_3in4",
+  "value": -0.0436,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_4in6",
+  "value": 0.0136,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_4in6",
+  "value": 0.0724,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_km",
+  "value": -0.0114,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_km",
+  "value": 0.0448,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_east",
+  "value": 0.0116,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_east",
+  "value": -0.0451,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_west",
+  "value": 0.0289,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_west",
+  "value": -0.0665,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "h_local_hour",
+  "value": 0.0067,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "B",
+  "group": "a_body_clock",
+  "value": -0.0116,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "intercept",
+  "value": 0.1548,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "elo_diff",
+  "value": 0.5895,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_b2b",
+  "value": -0.2728,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_b2b",
+  "value": 0.2365,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_rest2",
+  "value": 0.0032,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_rest2",
+  "value": -0.0828,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_rest3",
+  "value": -0.0893,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_rest3",
+  "value": -0.0017,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_opener",
+  "value": 0.2128,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_opener",
+  "value": -0.3157,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_3in4",
+  "value": -0.0748,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_3in4",
+  "value": -0.0435,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_4in6",
+  "value": 0.0142,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_4in6",
+  "value": 0.0733,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_km",
+  "value": -0.0114,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_km",
+  "value": 0.0456,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_east",
+  "value": 0.0113,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_east",
+  "value": -0.046,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_west",
+  "value": 0.0285,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_west",
+  "value": -0.0675,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_local_hour",
+  "value": 0.0067,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_body_clock",
+  "value": -0.0115,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "h_goalie",
+  "value": -0.0285,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C as planned",
+  "group": "a_goalie",
+  "value": -0.0826,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "intercept",
+  "value": 0.1596,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "elo_diff",
+  "value": 0.6043,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_b2b",
+  "value": -0.2651,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_b2b",
+  "value": 0.2296,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_rest2",
+  "value": 0.0026,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_rest2",
+  "value": -0.0822,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_rest3",
+  "value": -0.0906,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_rest3",
+  "value": -0.0005,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_opener",
+  "value": 0.2029,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_opener",
+  "value": -0.3086,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_3in4",
+  "value": -0.0763,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_3in4",
+  "value": -0.0428,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_4in6",
+  "value": 0.0136,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_4in6",
+  "value": 0.074,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_km",
+  "value": -0.012,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_km",
+  "value": 0.0455,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_east",
+  "value": 0.0112,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_east",
+  "value": -0.0471,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_west",
+  "value": 0.0285,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_west",
+  "value": -0.0675,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_local_hour",
+  "value": 0.0064,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_body_clock",
+  "value": -0.0111,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_goalie",
+  "value": 0.0618,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_goalie",
+  "value": -0.1703,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_usual_goalie",
+  "value": -0.1844,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_usual_goalie",
+  "value": 0.1869,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "h_new_goalie",
+  "value": -0.046,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "C",
+  "group": "a_new_goalie",
+  "value": 0.0149,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "intercept",
+  "value": 0.1682,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "elo_diff",
+  "value": 0.604,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_b2b",
+  "value": -0.2597,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_b2b",
+  "value": 0.2289,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_rest2",
+  "value": 0.0013,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_rest2",
+  "value": -0.0818,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_rest3",
+  "value": -0.0917,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_rest3",
+  "value": -0.0002,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_opener",
+  "value": 0.2066,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_opener",
+  "value": -0.312,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_3in4",
+  "value": -0.077,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_3in4",
+  "value": -0.0422,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_4in6",
+  "value": 0.0131,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_4in6",
+  "value": 0.0737,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_km",
+  "value": -0.0121,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_km",
+  "value": 0.0453,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_east",
+  "value": 0.0112,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_east",
+  "value": -0.0471,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_west",
+  "value": 0.0286,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_west",
+  "value": -0.067,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_local_hour",
+  "value": 0.0064,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_body_clock",
+  "value": -0.0113,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_goalie",
+  "value": 0.0417,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_goalie",
+  "value": -0.1701,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_usual_goalie",
+  "value": -0.1696,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_usual_goalie",
+  "value": 0.186,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_new_goalie",
+  "value": -0.0348,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_new_goalie",
+  "value": 0.0139,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "h_backup",
+  "value": -0.0312,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "coefficient",
+  "model": "D",
+  "group": "a_backup",
+  "value": 0.0027,
+  "unit": "log odds of a home win"
+ },
+ {
+  "what": "games",
+  "value": 19735,
+  "group": "all"
+ }
+]
