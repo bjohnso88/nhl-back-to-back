@@ -1,0 +1,11 @@
+# Raw data and the database are rebuilt by the ingest scripts, never committed
+data/
+*.duckdb
+*.duckdb.*
+
+.env
+.env.*
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
