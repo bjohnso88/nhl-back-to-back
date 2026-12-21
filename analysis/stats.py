@@ -64,7 +64,7 @@ def save(name, rows):
     """Write one script's numbers to results/, rounded so reruns match."""
     path = ROOT / "results" / f"{name}.json"
     path.parent.mkdir(exist_ok=True)
-    clean = [{k: round(float(v), 4) if isinstance(v, (float, np.floating)) else v for k, v in r.items()} for r in rows]
+    clean = [{k: round(float(v), 6) if isinstance(v, (float, np.floating)) else v for k, v in r.items()} for r in rows]
     path.write_text(json.dumps(clean, indent=1) + "\n")
 
 

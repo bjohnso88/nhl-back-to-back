@@ -1,8 +1,7 @@
-"""Download everything once, then build data/nhl.duckdb: uv run python -m ingest.run [--update]
+"""Download everything once, then build data/nhl.duckdb: uv run python -m ingest.run
 
-Raw files are kept in data/raw and reused, so a rebuild gives the same database. --update refetches the current season.
+Raw files are kept in data/raw and reused, so a rebuild gives the same database.
 """
-import argparse
 import json
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -12,9 +11,10 @@ import db
 from ingest import moneypuck, nhl
 from ingest.fetch import RAW, cached
 
-FIRST = 2008  # 2008-09 and 2009-10 only warm up Elo and goalie ratings
-LAST = date.today().year - (date.today().month < 9)
-SEASONS = range(FIRST, LAST + 1)
+# The study stops here so that later runs give the same numbers. To extend it, move the date and delete that season's
+# files from data/raw/schedule and data/raw/moneypuck.
+THROUGH = date(2026, 12, 20)
+SEASONS = range(2008, 2027)  # 2008-09 and 2009-10 only warm up Elo and goalie ratings
 
 
 def raw_schedule(season):
@@ -22,7 +22,8 @@ def raw_schedule(season):
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(nhl.schedule(season)))
-    return [nhl.parse_game(g) for g in json.loads(path.read_text())]
+    games = [nhl.parse_game(g) for g in json.loads(path.read_text())]
+    return [g for g in games if g[3] <= THROUGH]
 
 
 def files():
@@ -83,11 +84,6 @@ def build(con, games):
 
 
 def main():
-    ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("--update", action="store_true", help="refetch the current season")
-    if ap.parse_args().update:
-        for path in (f"schedule/{LAST}.json", f"moneypuck/shots_{LAST}.zip.gz", "moneypuck/all_teams.csv.gz"):
-            (RAW / path).unlink(missing_ok=True)
     games, failed = download()
     if failed:
         sys.exit(f"{len(failed)} downloads failed; run again to retry them")

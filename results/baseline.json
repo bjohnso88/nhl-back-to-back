@@ -3,9 +3,9 @@
   "what": "win rate",
   "venue": "all",
   "rest": "0",
-  "value": 0.4456,
-  "lo": 0.4354,
-  "hi": 0.4552,
+  "value": 0.445599,
+  "lo": 0.43592,
+  "hi": 0.455612,
   "n": 6544,
   "published": 0.45
  },
@@ -13,19 +13,19 @@
   "what": "win rate",
   "venue": "all",
   "rest": "1",
-  "value": 0.5083,
-  "lo": 0.5046,
-  "hi": 0.5121,
-  "n": 22051,
+  "value": 0.508277,
+  "lo": 0.504512,
+  "hi": 0.512139,
+  "n": 22049,
   "published": 0.508
  },
  {
   "what": "win rate",
   "venue": "all",
   "rest": "2",
-  "value": 0.522,
-  "lo": 0.5128,
-  "hi": 0.5317,
+  "value": 0.522042,
+  "lo": 0.512879,
+  "hi": 0.531737,
   "n": 7327,
   "published": 0.521
  },
@@ -33,9 +33,9 @@
   "what": "win rate",
   "venue": "all",
   "rest": "3+",
-  "value": 0.5017,
-  "lo": 0.4872,
-  "hi": 0.5166,
+  "value": 0.501652,
+  "lo": 0.487336,
+  "hi": 0.516339,
   "n": 3026,
   "published": 0.501
  },
@@ -43,27 +43,27 @@
   "what": "win rate",
   "venue": "all",
   "rest": "opener",
-  "value": 0.5133,
-  "lo": 0.4935,
-  "hi": 0.5326,
+  "value": 0.513308,
+  "lo": 0.494047,
+  "hi": 0.532835,
   "n": 526
  },
  {
   "what": "win rate",
   "venue": "all",
   "rest": "0 minus 1",
-  "value": -0.0627,
-  "lo": -0.0749,
-  "hi": -0.0509,
-  "n": 39474
+  "value": -0.062678,
+  "lo": -0.075003,
+  "hi": -0.050647,
+  "n": 39472
  },
  {
   "what": "win rate",
   "venue": "away",
   "rest": "0",
-  "value": 0.4225,
-  "lo": 0.4083,
-  "hi": 0.4367,
+  "value": 0.422523,
+  "lo": 0.407869,
+  "hi": 0.437654,
   "n": 4440,
   "published": 0.422
  },
@@ -71,19 +71,19 @@
   "what": "win rate",
   "venue": "away",
   "rest": "1",
-  "value": 0.4633,
-  "lo": 0.4539,
-  "hi": 0.4726,
-  "n": 10424,
+  "value": 0.463206,
+  "lo": 0.453287,
+  "hi": 0.472438,
+  "n": 10423,
   "published": 0.461
  },
  {
   "what": "win rate",
   "venue": "away",
   "rest": "2",
-  "value": 0.4913,
-  "lo": 0.4745,
-  "hi": 0.5076,
+  "value": 0.491338,
+  "lo": 0.47486,
+  "hi": 0.508154,
   "n": 3348,
   "published": 0.48
  },
@@ -91,9 +91,9 @@
   "what": "win rate",
   "venue": "away",
   "rest": "3+",
-  "value": 0.4724,
-  "lo": 0.4445,
-  "hi": 0.5018,
+  "value": 0.472374,
+  "lo": 0.444715,
+  "hi": 0.499604,
   "n": 1285,
   "published": 0.466
  },
@@ -101,27 +101,27 @@
   "what": "win rate",
   "venue": "away",
   "rest": "opener",
-  "value": 0.4792,
-  "lo": 0.4156,
-  "hi": 0.5438,
+  "value": 0.479167,
+  "lo": 0.414062,
+  "hi": 0.541694,
   "n": 240
  },
  {
   "what": "win rate",
   "venue": "away",
   "rest": "0 minus 1",
-  "value": -0.0407,
-  "lo": -0.0585,
-  "hi": -0.0234,
-  "n": 19737
+  "value": -0.040684,
+  "lo": -0.058193,
+  "hi": -0.023143,
+  "n": 19736
  },
  {
   "what": "win rate",
   "venue": "home",
   "rest": "0",
-  "value": 0.4943,
-  "lo": 0.4728,
-  "hi": 0.5161,
+  "value": 0.494297,
+  "lo": 0.473634,
+  "hi": 0.515214,
   "n": 2104,
   "published": 0.509
  },
@@ -129,19 +129,19 @@
   "what": "win rate",
   "venue": "home",
   "rest": "1",
-  "value": 0.5486,
-  "lo": 0.5398,
-  "hi": 0.5575,
-  "n": 11627,
+  "value": 0.548684,
+  "lo": 0.540313,
+  "hi": 0.557613,
+  "n": 11626,
   "published": 0.55
  },
  {
   "what": "win rate",
   "venue": "home",
   "rest": "2",
-  "value": 0.5479,
-  "lo": 0.5327,
-  "hi": 0.5636,
+  "value": 0.547876,
+  "lo": 0.532677,
+  "hi": 0.563418,
   "n": 3979,
   "published": 0.557
  },
@@ -149,9 +149,9 @@
   "what": "win rate",
   "venue": "home",
   "rest": "3+",
-  "value": 0.5233,
-  "lo": 0.5003,
-  "hi": 0.5467,
+  "value": 0.523262,
+  "lo": 0.499993,
+  "hi": 0.547809,
   "n": 1741,
   "published": 0.526
  },
@@ -159,270 +159,270 @@
   "what": "win rate",
   "venue": "home",
   "rest": "opener",
-  "value": 0.542,
-  "lo": 0.484,
-  "hi": 0.5966,
+  "value": 0.541958,
+  "lo": 0.482632,
+  "hi": 0.602529,
   "n": 286
  },
  {
   "what": "win rate",
   "venue": "home",
   "rest": "0 minus 1",
-  "value": -0.0543,
-  "lo": -0.0786,
-  "hi": -0.0307,
-  "n": 19737
+  "value": -0.054387,
+  "lo": -0.076794,
+  "hi": -0.03232,
+  "n": 19736
  },
  {
   "what": "goal difference",
   "venue": "all",
   "rest": "0",
-  "value": -0.2842,
-  "lo": -0.3344,
-  "hi": -0.2363,
+  "value": -0.28423,
+  "lo": -0.334462,
+  "hi": -0.232727,
   "n": 6544
  },
  {
   "what": "goal difference",
   "venue": "all",
   "rest": "1",
-  "value": 0.0363,
-  "lo": 0.0165,
-  "hi": 0.0552,
-  "n": 22051
+  "value": 0.036328,
+  "lo": 0.017796,
+  "hi": 0.055626,
+  "n": 22049
  },
  {
   "what": "goal difference",
   "venue": "all",
   "rest": "2",
-  "value": 0.1268,
-  "lo": 0.0789,
-  "hi": 0.1736,
+  "value": 0.126791,
+  "lo": 0.081261,
+  "hi": 0.173981,
   "n": 7327
  },
  {
   "what": "goal difference",
   "venue": "all",
   "rest": "3+",
-  "value": 0.0291,
-  "lo": -0.0469,
-  "hi": 0.1066,
+  "value": 0.029081,
+  "lo": -0.045693,
+  "hi": 0.1023,
   "n": 3026
  },
  {
   "what": "goal difference",
   "venue": "all",
   "rest": "opener",
-  "value": 0.0798,
-  "lo": -0.0108,
-  "hi": 0.1788,
+  "value": 0.079848,
+  "lo": -0.015258,
+  "hi": 0.186142,
   "n": 526
  },
  {
   "what": "goal difference",
   "venue": "all",
   "rest": "0 minus 1",
-  "value": -0.3206,
-  "lo": -0.3813,
-  "hi": -0.261,
-  "n": 39474
+  "value": -0.320558,
+  "lo": -0.381144,
+  "hi": -0.258164,
+  "n": 39472
  },
  {
   "what": "goal difference",
   "venue": "away",
   "rest": "0",
-  "value": -0.4385,
-  "lo": -0.5147,
-  "hi": -0.3701,
+  "value": -0.438514,
+  "lo": -0.513415,
+  "hi": -0.363321,
   "n": 4440
  },
  {
   "what": "goal difference",
   "venue": "away",
   "rest": "1",
-  "value": -0.2384,
-  "lo": -0.2853,
-  "hi": -0.1899,
-  "n": 10424
+  "value": -0.238703,
+  "lo": -0.289515,
+  "hi": -0.190595,
+  "n": 10423
  },
  {
   "what": "goal difference",
   "venue": "away",
   "rest": "2",
-  "value": -0.0693,
-  "lo": -0.1521,
-  "hi": 0.0098,
+  "value": -0.069295,
+  "lo": -0.150182,
+  "hi": 0.016052,
   "n": 3348
  },
  {
   "what": "goal difference",
   "venue": "away",
   "rest": "3+",
-  "value": -0.1595,
-  "lo": -0.2995,
-  "hi": -0.0198,
+  "value": -0.159533,
+  "lo": -0.29706,
+  "hi": -0.020758,
   "n": 1285
  },
  {
   "what": "goal difference",
   "venue": "away",
   "rest": "opener",
-  "value": -0.1583,
-  "lo": -0.4825,
-  "hi": 0.1729,
+  "value": -0.158333,
+  "lo": -0.487724,
+  "hi": 0.176237,
   "n": 240
  },
  {
   "what": "goal difference",
   "venue": "away",
   "rest": "0 minus 1",
-  "value": -0.2001,
-  "lo": -0.2844,
-  "hi": -0.1147,
-  "n": 19737
+  "value": -0.199811,
+  "lo": -0.290458,
+  "hi": -0.108284,
+  "n": 19736
  },
  {
   "what": "goal difference",
   "venue": "home",
   "rest": "0",
-  "value": 0.0413,
-  "lo": -0.0693,
-  "hi": 0.1499,
+  "value": 0.04135,
+  "lo": -0.06546,
+  "hi": 0.140704,
   "n": 2104
  },
  {
   "what": "goal difference",
   "venue": "home",
   "rest": "1",
-  "value": 0.2826,
-  "lo": 0.2378,
-  "hi": 0.3264,
-  "n": 11627
+  "value": 0.2829,
+  "lo": 0.240476,
+  "hi": 0.329192,
+  "n": 11626
  },
  {
   "what": "goal difference",
   "venue": "home",
   "rest": "2",
-  "value": 0.2918,
-  "lo": 0.2156,
-  "hi": 0.3727,
+  "value": 0.291782,
+  "lo": 0.215349,
+  "hi": 0.368976,
   "n": 3979
  },
  {
   "what": "goal difference",
   "venue": "home",
   "rest": "3+",
-  "value": 0.1683,
-  "lo": 0.0474,
-  "hi": 0.2863,
+  "value": 0.168294,
+  "lo": 0.051335,
+  "hi": 0.291867,
   "n": 1741
  },
  {
   "what": "goal difference",
   "venue": "home",
   "rest": "opener",
-  "value": 0.2797,
-  "lo": -0.0338,
-  "hi": 0.5849,
+  "value": 0.27972,
+  "lo": -0.037466,
+  "hi": 0.604387,
   "n": 286
  },
  {
   "what": "goal difference",
   "venue": "home",
   "rest": "0 minus 1",
-  "value": -0.2413,
-  "lo": -0.3592,
-  "hi": -0.1232,
-  "n": 19737
+  "value": -0.241551,
+  "lo": -0.356695,
+  "hi": -0.134665,
+  "n": 19736
  },
  {
   "what": "regulation win rate",
   "venue": "all",
   "rest": "0",
-  "value": 0.3415,
-  "lo": 0.331,
-  "hi": 0.3517,
+  "value": 0.341534,
+  "lo": 0.33106,
+  "hi": 0.351782,
   "n": 6544
  },
  {
   "what": "regulation win rate",
   "venue": "all",
   "rest": "1",
-  "value": 0.3913,
-  "lo": 0.3865,
-  "hi": 0.3964,
-  "n": 22051
+  "value": 0.39131,
+  "lo": 0.386323,
+  "hi": 0.396034,
+  "n": 22049
  },
  {
   "what": "regulation win rate",
   "venue": "all",
   "rest": "2",
-  "value": 0.4033,
-  "lo": 0.3935,
-  "hi": 0.4133,
+  "value": 0.403303,
+  "lo": 0.393299,
+  "hi": 0.413327,
   "n": 7327
  },
  {
   "what": "regulation win rate",
   "venue": "all",
   "rest": "3+",
-  "value": 0.3837,
-  "lo": 0.3685,
-  "hi": 0.3995,
+  "value": 0.383675,
+  "lo": 0.36856,
+  "hi": 0.399059,
   "n": 3026
  },
  {
   "what": "regulation win rate",
   "venue": "all",
   "rest": "opener",
-  "value": 0.4125,
-  "lo": 0.3842,
-  "hi": 0.4399,
+  "value": 0.412548,
+  "lo": 0.385185,
+  "hi": 0.438892,
   "n": 526
  },
  {
   "what": "regulation win rate",
   "venue": "all",
   "rest": "0 minus 1",
-  "value": -0.0498,
-  "lo": -0.0621,
-  "hi": -0.0376,
-  "n": 39474
+  "value": -0.049776,
+  "lo": -0.062363,
+  "hi": -0.037567,
+  "n": 39472
  },
  {
   "what": "regulation win rate",
   "venue": "away",
   "rest": "0",
-  "value": 0.3158,
-  "lo": 0.3018,
-  "hi": 0.3292,
+  "value": 0.315766,
+  "lo": 0.302335,
+  "hi": 0.329365,
   "n": 4440
  },
  {
   "what": "regulation win rate",
   "venue": "away",
   "rest": "1",
-  "value": 0.3513,
-  "lo": 0.3424,
-  "hi": 0.3608,
-  "n": 10424
+  "value": 0.351242,
+  "lo": 0.341979,
+  "hi": 0.360053,
+  "n": 10423
  },
  {
   "what": "regulation win rate",
   "venue": "away",
   "rest": "2",
-  "value": 0.371,
-  "lo": 0.3543,
-  "hi": 0.3868,
+  "value": 0.370968,
+  "lo": 0.354779,
+  "hi": 0.38726,
   "n": 3348
  },
  {
   "what": "regulation win rate",
   "venue": "away",
   "rest": "3+",
-  "value": 0.3549,
-  "lo": 0.3281,
-  "hi": 0.3817,
+  "value": 0.354864,
+  "lo": 0.327894,
+  "hi": 0.380265,
   "n": 1285
  },
  {
@@ -430,324 +430,324 @@
   "venue": "away",
   "rest": "opener",
   "value": 0.375,
-  "lo": 0.3139,
-  "hi": 0.438,
+  "lo": 0.309788,
+  "hi": 0.434604,
   "n": 240
  },
  {
   "what": "regulation win rate",
   "venue": "away",
   "rest": "0 minus 1",
-  "value": -0.0355,
-  "lo": -0.0517,
-  "hi": -0.0187,
-  "n": 19737
+  "value": -0.035477,
+  "lo": -0.052012,
+  "hi": -0.019376,
+  "n": 19736
  },
  {
   "what": "regulation win rate",
   "venue": "home",
   "rest": "0",
-  "value": 0.3959,
-  "lo": 0.3736,
-  "hi": 0.4176,
+  "value": 0.395913,
+  "lo": 0.375302,
+  "hi": 0.417444,
   "n": 2104
  },
  {
   "what": "regulation win rate",
   "venue": "home",
   "rest": "1",
-  "value": 0.4272,
-  "lo": 0.418,
-  "hi": 0.4361,
-  "n": 11627
+  "value": 0.427232,
+  "lo": 0.418618,
+  "hi": 0.436402,
+  "n": 11626
  },
  {
   "what": "regulation win rate",
   "venue": "home",
   "rest": "2",
-  "value": 0.4305,
-  "lo": 0.4153,
-  "hi": 0.4459,
+  "value": 0.43051,
+  "lo": 0.415341,
+  "hi": 0.445566,
   "n": 3979
  },
  {
   "what": "regulation win rate",
   "venue": "home",
   "rest": "3+",
-  "value": 0.4049,
-  "lo": 0.3823,
-  "hi": 0.428,
+  "value": 0.40494,
+  "lo": 0.382778,
+  "hi": 0.428413,
   "n": 1741
  },
  {
   "what": "regulation win rate",
   "venue": "home",
   "rest": "opener",
-  "value": 0.4441,
-  "lo": 0.3851,
-  "hi": 0.4983,
+  "value": 0.444056,
+  "lo": 0.385412,
+  "hi": 0.503572,
   "n": 286
  },
  {
   "what": "regulation win rate",
   "venue": "home",
   "rest": "0 minus 1",
-  "value": -0.0313,
-  "lo": -0.0543,
-  "hi": -0.0083,
-  "n": 19737
+  "value": -0.03132,
+  "lo": -0.053818,
+  "hi": -0.009261,
+  "n": 19736
  },
  {
   "what": "win rate without shootout games",
   "venue": "all",
   "rest": "0",
-  "value": 0.4423,
-  "lo": 0.4322,
-  "hi": 0.4525,
+  "value": 0.442343,
+  "lo": 0.432138,
+  "hi": 0.453418,
   "n": 5923
  },
  {
   "what": "win rate without shootout games",
   "venue": "all",
   "rest": "1",
-  "value": 0.5086,
-  "lo": 0.5044,
-  "hi": 0.5127,
-  "n": 19989
+  "value": 0.508581,
+  "lo": 0.504212,
+  "hi": 0.512644,
+  "n": 19987
  },
  {
   "what": "win rate without shootout games",
   "venue": "all",
   "rest": "2",
-  "value": 0.5252,
-  "lo": 0.5147,
-  "hi": 0.5353,
+  "value": 0.525158,
+  "lo": 0.515009,
+  "hi": 0.535342,
   "n": 6638
  },
  {
   "what": "win rate without shootout games",
   "venue": "all",
   "rest": "3+",
-  "value": 0.4987,
-  "lo": 0.4833,
-  "hi": 0.514,
+  "value": 0.498731,
+  "lo": 0.483357,
+  "hi": 0.513738,
   "n": 2759
  },
  {
   "what": "win rate without shootout games",
   "venue": "all",
   "rest": "opener",
-  "value": 0.5135,
-  "lo": 0.4943,
-  "hi": 0.5333,
+  "value": 0.513514,
+  "lo": 0.493301,
+  "hi": 0.533743,
   "n": 481
  },
  {
   "what": "win rate without shootout games",
   "venue": "all",
   "rest": "0 minus 1",
-  "value": -0.0662,
-  "lo": -0.0785,
-  "hi": -0.0538,
-  "n": 35790
+  "value": -0.066237,
+  "lo": -0.079243,
+  "hi": -0.052508,
+  "n": 35788
  },
  {
   "what": "win rate without shootout games",
   "venue": "away",
   "rest": "0",
-  "value": 0.4135,
-  "lo": 0.3987,
-  "hi": 0.4284,
+  "value": 0.413476,
+  "lo": 0.39809,
+  "hi": 0.428715,
   "n": 4022
  },
  {
   "what": "win rate without shootout games",
   "venue": "away",
   "rest": "1",
-  "value": 0.4597,
-  "lo": 0.4496,
-  "hi": 0.4691,
-  "n": 9457
+  "value": 0.459602,
+  "lo": 0.449897,
+  "hi": 0.469375,
+  "n": 9456
  },
  {
   "what": "win rate without shootout games",
   "venue": "away",
   "rest": "2",
-  "value": 0.4873,
-  "lo": 0.4697,
-  "hi": 0.5055,
+  "value": 0.487315,
+  "lo": 0.469933,
+  "hi": 0.506417,
   "n": 3035
  },
  {
   "what": "win rate without shootout games",
   "venue": "away",
   "rest": "3+",
-  "value": 0.4716,
-  "lo": 0.4424,
-  "hi": 0.4996,
+  "value": 0.471601,
+  "lo": 0.443652,
+  "hi": 0.500011,
   "n": 1162
  },
  {
   "what": "win rate without shootout games",
   "venue": "away",
   "rest": "opener",
-  "value": 0.4612,
-  "lo": 0.3932,
-  "hi": 0.5315,
+  "value": 0.461187,
+  "lo": 0.397947,
+  "hi": 0.532417,
   "n": 219
  },
  {
   "what": "win rate without shootout games",
   "venue": "away",
   "rest": "0 minus 1",
-  "value": -0.0462,
-  "lo": -0.0634,
-  "hi": -0.0282,
-  "n": 17895
+  "value": -0.046126,
+  "lo": -0.063859,
+  "hi": -0.028401,
+  "n": 17894
  },
  {
   "what": "win rate without shootout games",
   "venue": "home",
   "rest": "0",
-  "value": 0.5034,
-  "lo": 0.4812,
-  "hi": 0.5262,
+  "value": 0.503419,
+  "lo": 0.481972,
+  "hi": 0.525982,
   "n": 1901
  },
  {
   "what": "win rate without shootout games",
   "venue": "home",
   "rest": "1",
-  "value": 0.5525,
-  "lo": 0.5424,
-  "hi": 0.5621,
-  "n": 10532
+  "value": 0.552559,
+  "lo": 0.542994,
+  "hi": 0.561725,
+  "n": 10531
  },
  {
   "what": "win rate without shootout games",
   "venue": "home",
   "rest": "2",
-  "value": 0.557,
-  "lo": 0.5401,
-  "hi": 0.5731,
+  "value": 0.557036,
+  "lo": 0.540139,
+  "hi": 0.573563,
   "n": 3603
  },
  {
   "what": "win rate without shootout games",
   "venue": "home",
   "rest": "3+",
-  "value": 0.5185,
-  "lo": 0.4959,
-  "hi": 0.5431,
+  "value": 0.518472,
+  "lo": 0.494324,
+  "hi": 0.542352,
   "n": 1597
  },
  {
   "what": "win rate without shootout games",
   "venue": "home",
   "rest": "opener",
-  "value": 0.5573,
-  "lo": 0.4963,
-  "hi": 0.6174,
+  "value": 0.557252,
+  "lo": 0.492118,
+  "hi": 0.618185,
   "n": 262
  },
  {
   "what": "win rate without shootout games",
   "venue": "home",
   "rest": "0 minus 1",
-  "value": -0.0491,
-  "lo": -0.0737,
-  "hi": -0.0247,
-  "n": 17895
+  "value": -0.04914,
+  "lo": -0.073494,
+  "hi": -0.023946,
+  "n": 17894
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2010,
-  "value": 0.4727,
+  "value": 0.472689,
   "n": 476,
-  "home_share": 0.3256
+  "home_share": 0.32563
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2011,
-  "value": 0.4087,
+  "value": 0.408654,
   "n": 416,
-  "home_share": 0.2885
+  "home_share": 0.288462
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2012,
-  "value": 0.4563,
+  "value": 0.456274,
   "n": 263,
-  "home_share": 0.384
+  "home_share": 0.38403
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2013,
-  "value": 0.4807,
+  "value": 0.480726,
   "n": 441,
-  "home_share": 0.3107
+  "home_share": 0.310658
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2014,
-  "value": 0.4203,
+  "value": 0.42029,
   "n": 414,
-  "home_share": 0.2923
+  "home_share": 0.292271
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2015,
-  "value": 0.4434,
+  "value": 0.443373,
   "n": 415,
-  "home_share": 0.2892
+  "home_share": 0.289157
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2016,
-  "value": 0.4719,
+  "value": 0.47191,
   "n": 445,
-  "home_share": 0.3056
+  "home_share": 0.305618
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2017,
-  "value": 0.4306,
+  "value": 0.430556,
   "n": 432,
-  "home_share": 0.2801
+  "home_share": 0.280093
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2018,
-  "value": 0.4428,
+  "value": 0.442786,
   "n": 402,
-  "home_share": 0.3159
+  "home_share": 0.31592
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2019,
-  "value": 0.4773,
+  "value": 0.477273,
   "n": 352,
-  "home_share": 0.2841
+  "home_share": 0.284091
  },
  {
   "what": "win rate by season",
@@ -756,76 +756,76 @@
   "season": 2020,
   "value": 0.47,
   "n": 300,
-  "home_share": 0.4833
+  "home_share": 0.483333
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2021,
-  "value": 0.4124,
+  "value": 0.412442,
   "n": 434,
-  "home_share": 0.3387
+  "home_share": 0.33871
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2022,
-  "value": 0.4415,
+  "value": 0.441463,
   "n": 410,
-  "home_share": 0.3024
+  "home_share": 0.302439
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2023,
-  "value": 0.4513,
+  "value": 0.451253,
   "n": 359,
-  "home_share": 0.3343
+  "home_share": 0.334262
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2024,
-  "value": 0.4146,
+  "value": 0.414573,
   "n": 398,
-  "home_share": 0.304
+  "home_share": 0.30402
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2025,
-  "value": 0.4581,
+  "value": 0.45814,
   "n": 430,
-  "home_share": 0.3744
+  "home_share": 0.374419
  },
  {
   "what": "win rate by season",
   "venue": "all",
   "rest": "0",
   "season": 2026,
-  "value": 0.4076,
+  "value": 0.407643,
   "n": 157,
-  "home_share": 0.3057
+  "home_share": 0.305732
  },
  {
   "what": "zero-rest gap check",
   "venue": "all",
-  "ours_2010_2025": 0.4465,
+  "ours_2010_2025": 0.446532,
   "published": 0.45,
-  "implied_2005_2009": 0.4598,
+  "implied_2005_2009": 0.459797,
   "implied_n": 2261,
-  "measured_2008_2009": 0.4674,
+  "measured_2008_2009": 0.467403,
   "measured_n": 905
  },
  {
   "what": "zero-rest gap check",
   "venue": "away",
-  "ours_2010_2025": 0.4232,
+  "ours_2010_2025": 0.423228,
   "published": 0.422,
   "implied_2005_2009": 0.4186,
   "implied_n": 1564,
@@ -835,11 +835,11 @@
  {
   "what": "zero-rest gap check",
   "venue": "home",
-  "ours_2010_2025": 0.4956,
+  "ours_2010_2025": 0.495623,
   "published": 0.509,
-  "implied_2005_2009": 0.5485,
+  "implied_2005_2009": 0.548461,
   "implied_n": 697,
-  "measured_2008_2009": 0.5714,
+  "measured_2008_2009": 0.571429,
   "measured_n": 280
  }
 ]
