@@ -1,0 +1,40 @@
+team,first_season,last_season,city,lat,lon,tz
+ANA,2008,9999,Anaheim,33.8078,-117.8765,America/Los_Angeles
+ARI,2014,2021,Glendale,33.5319,-112.2611,America/Phoenix
+ARI,2022,2023,Tempe,33.4246,-111.9338,America/Phoenix
+ATL,2008,2010,Atlanta,33.7573,-84.3963,America/New_York
+BOS,2008,9999,Boston,42.3662,-71.0621,America/New_York
+BUF,2008,9999,Buffalo,42.8750,-78.8764,America/New_York
+CAR,2008,9999,Raleigh,35.8033,-78.7220,America/New_York
+CBJ,2008,9999,Columbus,39.9693,-83.0061,America/New_York
+CGY,2008,9999,Calgary,51.0375,-114.0519,America/Edmonton
+CHI,2008,9999,Chicago,41.8807,-87.6742,America/Chicago
+COL,2008,9999,Denver,39.7487,-105.0077,America/Denver
+DAL,2008,9999,Dallas,32.7905,-96.8103,America/Chicago
+DET,2008,9999,Detroit,42.3411,-83.0553,America/Detroit
+EDM,2008,9999,Edmonton,53.5469,-113.4979,America/Edmonton
+FLA,2008,9999,Sunrise,26.1584,-80.3256,America/New_York
+LAK,2008,9999,Los Angeles,34.0430,-118.2673,America/Los_Angeles
+MIN,2008,9999,St. Paul,44.9448,-93.1010,America/Chicago
+MTL,2008,9999,Montréal,45.4961,-73.5693,America/Toronto
+NJD,2008,9999,Newark,40.7335,-74.1711,America/New_York
+NSH,2008,9999,Nashville,36.1592,-86.7785,America/Chicago
+NYI,2008,2014,Uniondale,40.7229,-73.5906,America/New_York
+NYI,2015,2019,Brooklyn,40.6826,-73.9754,America/New_York
+NYI,2020,2020,Uniondale,40.7229,-73.5906,America/New_York
+NYI,2021,9999,Elmont,40.7118,-73.726,America/New_York
+NYR,2008,9999,New York,40.7505,-73.9934,America/New_York
+OTT,2008,9999,Ottawa,45.2969,-75.9272,America/Toronto
+PHI,2008,9999,Philadelphia,39.9012,-75.1720,America/New_York
+PHX,2008,2013,Glendale,33.5319,-112.2611,America/Phoenix
+PIT,2008,9999,Pittsburgh,40.4396,-79.9892,America/New_York
+SEA,2021,9999,Seattle,47.6221,-122.3540,America/Los_Angeles
+SJS,2008,9999,San Jose,37.3328,-121.9012,America/Los_Angeles
+STL,2008,9999,St. Louis,38.6268,-90.2026,America/Chicago
+TBL,2008,9999,Tampa,27.9427,-82.4518,America/New_York
+TOR,2008,9999,Toronto,43.6435,-79.3791,America/Toronto
+UTA,2024,9999,Salt Lake City,40.7683,-111.9011,America/Denver
+VAN,2008,9999,Vancouver,49.2778,-123.1089,America/Vancouver
+VGK,2017,9999,Las Vegas,36.1029,-115.1784,America/Los_Angeles
+WPG,2011,9999,Winnipeg,49.8927,-97.1437,America/Winnipeg
+WSH,2008,9999,Washington,38.8981,-77.0209,America/New_York
