@@ -1,0 +1,143 @@
+[
+ {
+  "what": "actual",
+  "group": "2,000 shots or more",
+  "value": 0.028247
+ },
+ {
+  "what": "actual",
+  "group": "under 2,000 shots of history",
+  "value": -0.131475
+ },
+ {
+  "what": "average goalie rating (goals per 100 shots)",
+  "group": "No. 1 goalies",
+  "value": 0.083377
+ },
+ {
+  "what": "average goalie rating (goals per 100 shots)",
+  "group": "backups",
+  "value": -0.029332
+ },
+ {
+  "what": "average miles traveled, 2013-14 to 2019-20",
+  "group": "home",
+  "value": 350.023003
+ },
+ {
+  "what": "average miles traveled, 2013-14 to 2019-20",
+  "group": "road",
+  "value": 644.283999
+ },
+ {
+  "what": "backup started, percent",
+  "group": "rested",
+  "value": 35.367187
+ },
+ {
+  "what": "backup started, percent",
+  "group": "zero rest",
+  "value": 59.856357
+ },
+ {
+  "what": "games",
+  "group": "all",
+  "value": 19736.0
+ },
+ {
+  "what": "rated",
+  "group": "2,000 shots or more",
+  "value": 0.045601
+ },
+ {
+  "what": "rated",
+  "group": "under 2,000 shots of history",
+  "value": 0.003602
+ },
+ {
+  "what": "same goalie started both nights",
+  "group": "2010-11 to 2019-20",
+  "value": 1214.0
+ },
+ {
+  "what": "same goalie started both nights",
+  "group": "2020-21",
+  "value": 46.0
+ },
+ {
+  "what": "same goalie started both nights",
+  "group": "2021-22 to 2025-26",
+  "value": 191.0
+ },
+ {
+  "what": "same goalie started both nights",
+  "group": "2026-27",
+  "value": 6.0
+ },
+ {
+  "what": "same goalie started both nights, percent of back-to-backs",
+  "group": "2010-11 to 2019-20",
+  "value": 29.930966
+ },
+ {
+  "what": "same goalie started both nights, percent of back-to-backs",
+  "group": "2020-21",
+  "value": 15.333333
+ },
+ {
+  "what": "same goalie started both nights, percent of back-to-backs",
+  "group": "2021-22 to 2025-26",
+  "value": 9.404234
+ },
+ {
+  "what": "same goalie started both nights, percent of back-to-backs",
+  "group": "2026-27",
+  "value": 3.821656
+ },
+ {
+  "what": "team-games on zero rest",
+  "group": "2010-11 to 2019-20",
+  "value": 4056.0
+ },
+ {
+  "what": "team-games on zero rest",
+  "group": "2020-21",
+  "value": 300.0
+ },
+ {
+  "what": "team-games on zero rest",
+  "group": "2021-22 to 2025-26",
+  "value": 2031.0
+ },
+ {
+  "what": "team-games on zero rest",
+  "group": "2026-27",
+  "value": 157.0
+ },
+ {
+  "what": "team-games on zero rest",
+  "group": "all",
+  "value": 6544.0
+ },
+ {
+  "what": "zero-rest games on the road, percent",
+  "group": "all",
+  "value": 67.848411
+ },
+ {
+  "what": "goalie shrinkage, shots",
+  "group": "2008-09 to 2009-10",
+  "value": 3389.54058,
+  "lo": 1844.41641,
+  "hi": 11922.534735,
+  "goalies": 106
+ },
+ {
+  "what": "goalie shrinkage, shots",
+  "group": "2010-11 to 2025-26",
+  "value": 4159.601331,
+  "lo": 3129.652454,
+  "hi": 5884.085391,
+  "goalies": 311
+ }
+]

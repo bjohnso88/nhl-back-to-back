@@ -1,0 +1,1466 @@
+[
+ {
+  "what": "back-to-backs",
+  "value": 6544
+ },
+ {
+  "what": "back-to-backs, goalie with thin history",
+  "value": 26.390587
+ },
+ {
+  "what": "back-to-backs, same goalie",
+  "value": 1457
+ },
+ {
+  "what": "games",
+  "value": 19735
+ },
+ {
+  "what": "chances",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.170415,
+  "lo": -0.208836,
+  "hi": -0.130102
+ },
+ {
+  "what": "chances share of goal difference",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": 65.783522,
+  "lo": 46.059555,
+  "hi": 96.543055
+ },
+ {
+  "what": "empty_net",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.038353,
+  "lo": -0.056727,
+  "hi": -0.019806
+ },
+ {
+  "what": "empty_net share of goal difference",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": 14.804966,
+  "lo": 8.724945,
+  "hi": 21.74849
+ },
+ {
+  "what": "finishing",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.012848,
+  "lo": -0.061619,
+  "hi": 0.034627
+ },
+ {
+  "what": "finishing share of goal difference",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": 4.959527,
+  "lo": -17.411219,
+  "hi": 20.453924
+ },
+ {
+  "what": "goal_diff",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.259055,
+  "lo": -0.341581,
+  "hi": -0.178654
+ },
+ {
+  "what": "goaltending",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.037439,
+  "lo": -0.088006,
+  "hi": 0.013625
+ },
+ {
+  "what": "goaltending share of goal difference",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": 14.451986,
+  "lo": -6.996602,
+  "hi": 29.522817
+ },
+ {
+  "what": "opp_xg",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": 0.085233,
+  "lo": 0.059201,
+  "hi": 0.113571
+ },
+ {
+  "what": "own_xg",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.085182,
+  "lo": -0.111882,
+  "hi": -0.059164
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.046538,
+  "lo": -0.063017,
+  "hi": -0.029516
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.044695,
+  "lo": -0.060815,
+  "hi": -0.027976
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.005165,
+  "lo": -0.028578,
+  "hi": 0.016561
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.051703,
+  "lo": -0.068005,
+  "hi": -0.035388
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.047015,
+  "lo": -0.063278,
+  "hi": -0.030207
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -0.03118,
+  "lo": -0.089111,
+  "hi": 0.028492
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": 0.077579,
+  "lo": 0.019856,
+  "hi": 0.135079
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": 0.108759,
+  "lo": 0.048645,
+  "hi": 0.16829
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -1.657571,
+  "lo": -2.026259,
+  "hi": -1.265192
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "all",
+  "group": "back-to-back",
+  "value": -1.764562,
+  "lo": -2.138525,
+  "hi": -1.37498
+ },
+ {
+  "what": "chances",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.168691,
+  "lo": -0.215014,
+  "hi": -0.123611
+ },
+ {
+  "what": "chances",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.227695,
+  "lo": -0.520512,
+  "hi": 0.050745
+ },
+ {
+  "what": "chances",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.161236,
+  "lo": -0.232913,
+  "hi": -0.092466
+ },
+ {
+  "what": "chances",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": 0.007455,
+  "lo": -0.073279,
+  "hi": 0.083761
+ },
+ {
+  "what": "chances",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.317833,
+  "lo": -0.547302,
+  "hi": -0.081679
+ },
+ {
+  "what": "chances share of goal difference",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": 89.190246,
+  "lo": 54.598158,
+  "hi": 166.522236
+ },
+ {
+  "what": "chances share of goal difference",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": 32.942149,
+  "lo": -14.709867,
+  "hi": 157.837373
+ },
+ {
+  "what": "chances share of goal difference",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 44.224124,
+  "lo": 24.675634,
+  "hi": 76.202617
+ },
+ {
+  "what": "chances share of goal difference",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 60.755358,
+  "lo": 8.110335,
+  "hi": 312.115007
+ },
+ {
+  "what": "empty_net",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.012814,
+  "lo": -0.03368,
+  "hi": 0.007398
+ },
+ {
+  "what": "empty_net",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.007401,
+  "lo": -0.129448,
+  "hi": 0.118686
+ },
+ {
+  "what": "empty_net",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.088386,
+  "lo": -0.122888,
+  "hi": -0.05362
+ },
+ {
+  "what": "empty_net",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.075572,
+  "lo": -0.11365,
+  "hi": -0.037061
+ },
+ {
+  "what": "empty_net",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.100261,
+  "lo": -0.224613,
+  "hi": 0.024863
+ },
+ {
+  "what": "empty_net share of goal difference",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": 6.774892,
+  "lo": -5.761673,
+  "hi": 16.505865
+ },
+ {
+  "what": "empty_net share of goal difference",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": 1.070766,
+  "lo": -54.874368,
+  "hi": 17.928676
+ },
+ {
+  "what": "empty_net share of goal difference",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 24.242634,
+  "lo": 16.254939,
+  "hi": 35.025524
+ },
+ {
+  "what": "empty_net share of goal difference",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 19.165443,
+  "lo": -11.470496,
+  "hi": 63.255801
+ },
+ {
+  "what": "finishing",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": 0.013131,
+  "lo": -0.044035,
+  "hi": 0.068242
+ },
+ {
+  "what": "finishing",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.242112,
+  "lo": -0.521167,
+  "hi": 0.039049
+ },
+ {
+  "what": "finishing",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.042218,
+  "lo": -0.123295,
+  "hi": 0.039661
+ },
+ {
+  "what": "finishing",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.055349,
+  "lo": -0.144972,
+  "hi": 0.033029
+ },
+ {
+  "what": "finishing",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.13297,
+  "lo": -0.386126,
+  "hi": 0.132191
+ },
+ {
+  "what": "finishing share of goal difference",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -6.942391,
+  "lo": -58.892178,
+  "hi": 17.639186
+ },
+ {
+  "what": "finishing share of goal difference",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": 35.027923,
+  "lo": -11.412358,
+  "hi": 79.939063
+ },
+ {
+  "what": "finishing share of goal difference",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 11.579631,
+  "lo": -13.568269,
+  "hi": 28.590553
+ },
+ {
+  "what": "finishing share of goal difference",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 25.417923,
+  "lo": -54.332689,
+  "hi": 87.457668
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.189136,
+  "lo": -0.289714,
+  "hi": -0.095525
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.691198,
+  "lo": -1.300807,
+  "hi": -0.092162
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.364589,
+  "lo": -0.496577,
+  "hi": -0.23114
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.175453,
+  "lo": -0.326286,
+  "hi": -0.02327
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.523136,
+  "lo": -0.981459,
+  "hi": -0.024128
+ },
+ {
+  "what": "goaltending",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.020762,
+  "lo": -0.07951,
+  "hi": 0.039027
+ },
+ {
+  "what": "goaltending",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.213989,
+  "lo": -0.502905,
+  "hi": 0.084371
+ },
+ {
+  "what": "goaltending",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.072749,
+  "lo": -0.152398,
+  "hi": 0.01087
+ },
+ {
+  "what": "goaltending",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.051987,
+  "lo": -0.140238,
+  "hi": 0.038376
+ },
+ {
+  "what": "goaltending",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 0.027929,
+  "lo": -0.226244,
+  "hi": 0.291732
+ },
+ {
+  "what": "goaltending share of goal difference",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": 10.977253,
+  "lo": -32.150713,
+  "hi": 33.394311
+ },
+ {
+  "what": "goaltending share of goal difference",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": 30.959162,
+  "lo": -35.05637,
+  "hi": 61.582897
+ },
+ {
+  "what": "goaltending share of goal difference",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 19.953611,
+  "lo": -3.990805,
+  "hi": 36.733605
+ },
+ {
+  "what": "goaltending share of goal difference",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -5.338724,
+  "lo": -225.208543,
+  "hi": 37.055564
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": 0.082912,
+  "lo": 0.051503,
+  "hi": 0.114248
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": 0.136769,
+  "lo": -0.010782,
+  "hi": 0.290164
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 0.076508,
+  "lo": 0.033884,
+  "hi": 0.122459
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.006403,
+  "lo": -0.055411,
+  "hi": 0.042389
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 0.195399,
+  "lo": 0.061278,
+  "hi": 0.327771
+ },
+ {
+  "what": "own_xg",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.085779,
+  "lo": -0.115576,
+  "hi": -0.054795
+ },
+ {
+  "what": "own_xg",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.090927,
+  "lo": -0.249001,
+  "hi": 0.069807
+ },
+ {
+  "what": "own_xg",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.084728,
+  "lo": -0.128074,
+  "hi": -0.038879
+ },
+ {
+  "what": "own_xg",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": 0.001051,
+  "lo": -0.04883,
+  "hi": 0.049672
+ },
+ {
+  "what": "own_xg",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.122434,
+  "lo": -0.261541,
+  "hi": 0.015167
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.0346,
+  "lo": -0.054357,
+  "hi": -0.015064
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.106553,
+  "lo": -0.235036,
+  "hi": 0.010723
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.062246,
+  "lo": -0.09141,
+  "hi": -0.031029
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.027647,
+  "lo": -0.060846,
+  "hi": 0.006865
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.135716,
+  "lo": -0.23912,
+  "hi": -0.028579
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.033011,
+  "lo": -0.052653,
+  "hi": -0.013973
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.100947,
+  "lo": -0.22601,
+  "hi": 0.013343
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.060106,
+  "lo": -0.08887,
+  "hi": -0.029718
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.027095,
+  "lo": -0.059848,
+  "hi": 0.006607
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.133186,
+  "lo": -0.235438,
+  "hi": -0.029492
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.024197,
+  "lo": -0.050552,
+  "hi": 0.00115
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": 0.084647,
+  "lo": -0.077534,
+  "hi": 0.240358
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 0.024748,
+  "lo": -0.016971,
+  "hi": 0.066249
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": 0.048945,
+  "lo": 0.001609,
+  "hi": 0.095997
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 0.069107,
+  "lo": -0.064785,
+  "hi": 0.19926
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.058797,
+  "lo": -0.078312,
+  "hi": -0.039972
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.021906,
+  "lo": -0.126398,
+  "hi": 0.076458
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.037498,
+  "lo": -0.066901,
+  "hi": -0.008386
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": 0.021299,
+  "lo": -0.012402,
+  "hi": 0.052743
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.06661,
+  "lo": -0.155674,
+  "hi": 0.018943
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.055885,
+  "lo": -0.074934,
+  "hi": -0.036977
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.002194,
+  "lo": -0.107014,
+  "hi": 0.093619
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -0.030629,
+  "lo": -0.060083,
+  "hi": -0.00158
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": 0.025255,
+  "lo": -0.008521,
+  "hi": 0.0573
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.050708,
+  "lo": -0.142716,
+  "hi": 0.034194
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -0.043074,
+  "lo": -0.113705,
+  "hi": 0.032876
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": 0.05894,
+  "lo": -0.183724,
+  "hi": 0.293832
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 0.003114,
+  "lo": -0.08219,
+  "hi": 0.084904
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": 0.046188,
+  "lo": -0.048564,
+  "hi": 0.142457
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -0.17561,
+  "lo": -0.444154,
+  "hi": 0.095149
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": 0.096869,
+  "lo": 0.029549,
+  "hi": 0.165771
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.059208,
+  "lo": -0.295267,
+  "hi": 0.187423
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 0.049372,
+  "lo": -0.032394,
+  "hi": 0.135143
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.047498,
+  "lo": -0.146893,
+  "hi": 0.045446
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 0.068213,
+  "lo": -0.208678,
+  "hi": 0.351406
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": 0.139944,
+  "lo": 0.067483,
+  "hi": 0.210322
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -0.118148,
+  "lo": -0.53725,
+  "hi": 0.277551
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": 0.046258,
+  "lo": -0.04077,
+  "hi": 0.136963
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.093686,
+  "lo": -0.193821,
+  "hi": 0.005372
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": 0.243823,
+  "lo": -0.08436,
+  "hi": 0.570346
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -1.554176,
+  "lo": -1.995344,
+  "hi": -1.097561
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -3.564803,
+  "lo": -6.053451,
+  "hi": -1.074796
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -1.697434,
+  "lo": -2.30562,
+  "hi": -1.115615
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.143259,
+  "lo": -0.844248,
+  "hi": 0.540502
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -2.858125,
+  "lo": -4.999836,
+  "hi": -0.825715
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by era",
+  "group": "2010-11 to 2019-20",
+  "value": -1.636863,
+  "lo": -2.078781,
+  "hi": -1.178582
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by era",
+  "group": "2020-21",
+  "value": -4.081592,
+  "lo": -6.697613,
+  "hi": -1.488221
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26",
+  "value": -1.839672,
+  "lo": -2.452116,
+  "hi": -1.237914
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by era",
+  "group": "2021-22 to 2025-26 minus 2010-11 to 2019-20",
+  "value": -0.202809,
+  "lo": -0.914916,
+  "hi": 0.48993
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by era",
+  "group": "2026-27",
+  "value": -2.892072,
+  "lo": -5.000484,
+  "hi": -0.765156
+ },
+ {
+  "what": "chances",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.172886,
+  "lo": -0.214026,
+  "hi": -0.129534
+ },
+ {
+  "what": "chances",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.162002,
+  "lo": -0.229721,
+  "hi": -0.096336
+ },
+ {
+  "what": "chances",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.010884,
+  "lo": -0.058414,
+  "hi": 0.081259
+ },
+ {
+  "what": "chances share of goal difference",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": 66.597515,
+  "lo": 46.054646,
+  "hi": 101.155303
+ },
+ {
+  "what": "chances share of goal difference",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": 62.985998,
+  "lo": 34.340102,
+  "hi": 130.02364
+ },
+ {
+  "what": "empty_net",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.041776,
+  "lo": -0.061815,
+  "hi": -0.021659
+ },
+ {
+  "what": "empty_net",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.026696,
+  "lo": -0.057416,
+  "hi": 0.002448
+ },
+ {
+  "what": "empty_net",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.015081,
+  "lo": -0.017395,
+  "hi": 0.046128
+ },
+ {
+  "what": "empty_net share of goal difference",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": 16.092704,
+  "lo": 9.498258,
+  "hi": 24.066624
+ },
+ {
+  "what": "empty_net share of goal difference",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": 10.379274,
+  "lo": -1.524898,
+  "hi": 22.380247
+ },
+ {
+  "what": "finishing",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.006384,
+  "lo": -0.058746,
+  "hi": 0.045455
+ },
+ {
+  "what": "finishing",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.034392,
+  "lo": -0.122152,
+  "hi": 0.048961
+ },
+ {
+  "what": "finishing",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.028008,
+  "lo": -0.117717,
+  "hi": 0.059532
+ },
+ {
+  "what": "finishing share of goal difference",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": 2.459057,
+  "lo": -23.731861,
+  "hi": 19.526004
+ },
+ {
+  "what": "finishing share of goal difference",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": 13.371403,
+  "lo": -28.899941,
+  "hi": 39.921334
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.259598,
+  "lo": -0.348747,
+  "hi": -0.171858
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.257203,
+  "lo": -0.391926,
+  "hi": -0.127243
+ },
+ {
+  "what": "goal_diff",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.002395,
+  "lo": -0.137446,
+  "hi": 0.139331
+ },
+ {
+  "what": "goaltending",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.038552,
+  "lo": -0.092969,
+  "hi": 0.014935
+ },
+ {
+  "what": "goaltending",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.034114,
+  "lo": -0.124677,
+  "hi": 0.055403
+ },
+ {
+  "what": "goaltending",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.004439,
+  "lo": -0.091519,
+  "hi": 0.097889
+ },
+ {
+  "what": "goaltending share of goal difference",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": 14.850724,
+  "lo": -7.755369,
+  "hi": 30.870575
+ },
+ {
+  "what": "goaltending share of goal difference",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": 13.263325,
+  "lo": -33.594259,
+  "hi": 39.776207
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": 0.084555,
+  "lo": 0.055853,
+  "hi": 0.11472
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": 0.087305,
+  "lo": 0.042264,
+  "hi": 0.136932
+ },
+ {
+  "what": "opp_xg",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.00275,
+  "lo": -0.04605,
+  "hi": 0.054505
+ },
+ {
+  "what": "own_xg",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.088331,
+  "lo": -0.116356,
+  "hi": -0.059493
+ },
+ {
+  "what": "own_xg",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.074697,
+  "lo": -0.119547,
+  "hi": -0.028334
+ },
+ {
+  "what": "own_xg",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.013635,
+  "lo": -0.03554,
+  "hi": 0.062153
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.047945,
+  "lo": -0.065942,
+  "hi": -0.028613
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.041747,
+  "lo": -0.067698,
+  "hi": -0.014195
+ },
+ {
+  "what": "p1_xg_diff",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.006198,
+  "lo": -0.022009,
+  "hi": 0.035932
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.046121,
+  "lo": -0.063712,
+  "hi": -0.027125
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.039838,
+  "lo": -0.065535,
+  "hi": -0.012543
+ },
+ {
+  "what": "p1_xg_diff_raw",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": 0.006282,
+  "lo": -0.02258,
+  "hi": 0.035698
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.002237,
+  "lo": -0.028251,
+  "hi": 0.02241
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.015137,
+  "lo": -0.05241,
+  "hi": 0.021591
+ },
+ {
+  "what": "p3_minus_p1",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.012901,
+  "lo": -0.05131,
+  "hi": 0.026397
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.050182,
+  "lo": -0.067564,
+  "hi": -0.032574
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.056884,
+  "lo": -0.082608,
+  "hi": -0.029943
+ },
+ {
+  "what": "p3_xg_diff",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.006703,
+  "lo": -0.033875,
+  "hi": 0.021807
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.045643,
+  "lo": -0.063233,
+  "hi": -0.027722
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.051687,
+  "lo": -0.077966,
+  "hi": -0.024582
+ },
+ {
+  "what": "p3_xg_diff_raw",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.006044,
+  "lo": -0.033432,
+  "hi": 0.022994
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -0.022816,
+  "lo": -0.085593,
+  "hi": 0.0399
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -0.05777,
+  "lo": -0.170627,
+  "hi": 0.053506
+ },
+ {
+  "what": "penalties_drawn",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.034955,
+  "lo": -0.15254,
+  "hi": 0.083055
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": 0.099864,
+  "lo": 0.034502,
+  "hi": 0.16123
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": 0.003589,
+  "lo": -0.101725,
+  "hi": 0.110769
+ },
+ {
+  "what": "penalties_taken",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.096275,
+  "lo": -0.210413,
+  "hi": 0.01978
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": 0.122679,
+  "lo": 0.058921,
+  "hi": 0.185923
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": 0.061359,
+  "lo": -0.039506,
+  "hi": 0.159461
+ },
+ {
+  "what": "penalty_diff",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.06132,
+  "lo": -0.163598,
+  "hi": 0.041176
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -1.641929,
+  "lo": -2.041328,
+  "hi": -1.225801
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -1.71083,
+  "lo": -2.32216,
+  "hi": -1.091316
+ },
+ {
+  "what": "xg_share_5v5",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.068901,
+  "lo": -0.718117,
+  "hi": 0.615032
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by goalie",
+  "group": "other goalie",
+  "value": -1.736157,
+  "lo": -2.140103,
+  "hi": -1.30691
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by goalie",
+  "group": "same goalie",
+  "value": -1.861285,
+  "lo": -2.483221,
+  "hi": -1.239374
+ },
+ {
+  "what": "xg_share_5v5_adj",
+  "sample": "by goalie",
+  "group": "same minus other",
+  "value": -0.125129,
+  "lo": -0.764024,
+  "hi": 0.561976
+ }
+]

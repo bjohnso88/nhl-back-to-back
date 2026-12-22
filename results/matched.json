@@ -1,0 +1,74 @@
+[
+ {
+  "what": "win_points",
+  "group": "same goalie",
+  "value": -6.588881,
+  "lo": -9.306795,
+  "hi": -3.952986,
+  "n": 1457,
+  "match_distance": 0.333089
+ },
+ {
+  "what": "goal_diff",
+  "group": "same goalie",
+  "value": -0.325463,
+  "lo": -0.458617,
+  "hi": -0.194499,
+  "n": 1457,
+  "match_distance": 0.333089
+ },
+ {
+  "what": "chances",
+  "group": "same goalie",
+  "value": -0.194197,
+  "lo": -0.258395,
+  "hi": -0.125806,
+  "n": 1457,
+  "match_distance": 0.333089
+ },
+ {
+  "what": "goaltending",
+  "group": "same goalie",
+  "value": -0.044802,
+  "lo": -0.135175,
+  "hi": 0.048503,
+  "n": 1457,
+  "match_distance": 0.333089
+ },
+ {
+  "what": "win_points",
+  "group": "other goalie",
+  "value": -5.618243,
+  "lo": -7.030175,
+  "hi": -4.19078,
+  "n": 5087,
+  "match_distance": 0.349717
+ },
+ {
+  "what": "goal_diff",
+  "group": "other goalie",
+  "value": -0.297268,
+  "lo": -0.369694,
+  "hi": -0.229015,
+  "n": 5087,
+  "match_distance": 0.349717
+ },
+ {
+  "what": "chances",
+  "group": "other goalie",
+  "value": -0.222346,
+  "lo": -0.257154,
+  "hi": -0.186508,
+  "n": 5087,
+  "match_distance": 0.349717
+ },
+ {
+  "what": "goaltending",
+  "group": "other goalie",
+  "value": -0.006632,
+  "lo": -0.056975,
+  "hi": 0.041757,
+  "n": 5087,
+  "match_distance": 0.349717
+ }
+]
