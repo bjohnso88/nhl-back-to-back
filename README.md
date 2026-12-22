@@ -84,3 +84,7 @@ The study stops at December 20, 2026, so later runs should give the same numbers
 - **NHL API** (`api-web.nhle.com`): schedules, scores and starting goalies. Unofficial and undocumented.
 - Charest J, Cook JD, Bender AM, Walch O, Grandner MA, Samuels CH. Associations between time zone changes, travel distance and performance: A retrospective analysis of 2013-2020 National Hockey League data. *J Sci Med Sport* 2022;25(12):1008-1016. [doi:10.1016/j.jsams.2022.10.005](https://doi.org/10.1016/j.jsams.2022.10.005)
 - Published win rates by rest: the back-to-back vignette of the [nhlscraper](https://cran.r-project.org/package=nhlscraper) R package.
+
+## License
+
+The code is under the [MIT license](LICENSE). The NHL and MoneyPuck data is not covered by it and keeps its owners' terms, including MoneyPuck's non-commercial rule.
